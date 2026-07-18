@@ -1,0 +1,9 @@
+name: better-fog-of-war
+displayName: Better Fog of War
+author: Чай
+description: Classic RTS fog of war for Mindustry.
+version: 0.1
+minGameVersion: 159
+java: true
+hidden: false
+main: betterfog.BetterFogMod
